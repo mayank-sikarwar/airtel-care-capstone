@@ -1,0 +1,6 @@
+test,stat,p_value,reject_005
+welch_t_app_vs_call,-8.0123,1.69945e-15,True
+mann_whitney_app_vs_call,713415.5,1.98871e-18,True
+paired_t_agents_before_after,4.819,4.19497e-05,True
+anova_categories,210.2702,1.80923e-196,True
+chi2_city_vs_channel,48.6058,1.0431e-05,True

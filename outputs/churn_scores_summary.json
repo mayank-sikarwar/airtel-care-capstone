@@ -1,0 +1,9 @@
+{
+  "n_subscribers": 2388,
+  "high_count": 353,
+  "medium_count": 258,
+  "low_count": 1777,
+  "high_churn_rate": 0.5694,
+  "medium_churn_rate": 0.2016,
+  "low_churn_rate": 0.0439
+}

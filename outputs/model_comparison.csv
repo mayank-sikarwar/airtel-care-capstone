@@ -1,0 +1,4 @@
+model,cv_roc_auc,cv_pr_auc,cv_f1
+logistic_regression,0.8782,0.6426,0.5447
+random_forest,0.8623,0.601,0.4723
+gradient_boosting,0.8691,0.6089,0.5224

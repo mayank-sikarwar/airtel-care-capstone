@@ -1,0 +1,13 @@
+feature,coefficient,abs_coefficient
+usage_change_pct,-0.9399,0.9399
+monthly_charges_inr,0.8951,0.8951
+tickets_90d,0.6118,0.6118
+contract_two_year,-0.5593,0.5593
+contract_one_year,-0.4344,0.4344
+tenure_months,-0.4282,0.4282
+autopay,-0.4106,0.4106
+support_calls_30d,0.3314,0.3314
+usage_3m_avg_gb,-0.2566,0.2566
+line_mobile,-0.1321,0.1321
+avg_resolution_hours,-0.0703,0.0703
+high_priority_tickets,0.045,0.045

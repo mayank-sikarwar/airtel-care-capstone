@@ -1,0 +1,4 @@
+method,n_outliers,share_pct
+iqr_1.5,160,4.58
+zscore_3,64,1.83
+modified_z_3.5,128,3.67

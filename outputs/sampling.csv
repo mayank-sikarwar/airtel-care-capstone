@@ -1,0 +1,4 @@
+method,n,mean_hours
+population,3492,26.0651
+simple_random,200,26.6405
+stratified_city,200,28.243

@@ -1,0 +1,4 @@
+strategy,cv_roc_auc,cv_pr_auc,cv_f1,cv_recall
+none,0.8782,0.6426,0.5447,0.4415
+class_weight_balanced,0.8783,0.6418,0.5348,0.7811
+smote,0.8766,0.6385,0.5242,0.7698

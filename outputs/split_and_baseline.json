@@ -1,0 +1,11 @@
+{
+  "n_total": 2388,
+  "n_train": 1910,
+  "n_test": 478,
+  "train_churn_rate": 0.1387,
+  "test_churn_rate": 0.1381,
+  "dummy_accuracy": 0.8619,
+  "dummy_f1": 0.0,
+  "dummy_recall": 0.0,
+  "n_features": 12
+}

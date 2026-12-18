@@ -1,0 +1,3 @@
+column,is_leakage,reason
+cancellation_reason,True,Populated only when churned=1
+retention_offer_declined,True,Recorded during cancellation process (85% churned vs 3% loyal)

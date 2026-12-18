@@ -1,0 +1,10 @@
+{
+  "model": "logistic_regression",
+  "threshold": 0.1,
+  "total_cost_inr": 82000,
+  "precision": 0.3478,
+  "recall": 0.8485,
+  "f1": 0.4934,
+  "cost_fn_inr": 4000,
+  "cost_fp_inr": 400
+}
